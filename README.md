@@ -2,7 +2,7 @@
 
 Landing page for **wayl**, a small social music log.
 
-The app's source code, docs and issues are in the main repo: **[github.com/acrazypie/wayl](https://github.com/acrazypie/wayl)**
+The app's source code, docs and issues are in the main repo: **[github.com/egenesi0/wayl](https://github.com/egenesi0/wayl)**
 
 ## License
 
